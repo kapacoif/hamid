@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Hamid
+ORG:KAPACOIF
+TITLE:Coiffeur
+TEL;TYPE=CELL:+33668497491
+EMAIL;TYPE=INTERNET:kapacoif@gmail.com
+ADR;TYPE=WORK:;;56 Avenue du Moudin de Notre Dame;Avignon;;84000;France
+URL:https://kapacoif.github.io/kapacoif/
+END:VCARD
